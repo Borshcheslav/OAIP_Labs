@@ -1,0 +1,110 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\User\\Desktop\\LabWorks_2026\\LabWorks_\u21169\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{165CAAF3-F5C9-456C-8D6B-26A6DB7F1424}|Task 5.5\\Task 5.5.csproj|c:\\users\\user\\desktop\\labworks_2026\\labworks_\u21169\\task 5.5\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{165CAAF3-F5C9-456C-8D6B-26A6DB7F1424}|Task 5.5\\Task 5.5.csproj|solutionrelative:task 5.5\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{06B8B4CE-DCF5-4A10-AF90-D66B3B7F2AE2}|Task 5.4\\Task 5.4.csproj|c:\\users\\user\\desktop\\labworks_2026\\labworks_\u21169\\task 5.4\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{06B8B4CE-DCF5-4A10-AF90-D66B3B7F2AE2}|Task 5.4\\Task 5.4.csproj|solutionrelative:task 5.4\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B284F56E-B11E-4B2F-8DBF-44A252530FA9}|Task 5.3\\Task 5.3.csproj|c:\\users\\user\\desktop\\labworks_2026\\labworks_\u21169\\task 5.3\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B284F56E-B11E-4B2F-8DBF-44A252530FA9}|Task 5.3\\Task 5.3.csproj|solutionrelative:task 5.3\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE02E620-0F88-47E8-9029-0E3E2620CA3B}|Task 5.2\\Task 5.2.csproj|c:\\users\\user\\desktop\\labworks_2026\\labworks_\u21169\\task 5.2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AE02E620-0F88-47E8-9029-0E3E2620CA3B}|Task 5.2\\Task 5.2.csproj|solutionrelative:task 5.2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{90E9EDA3-2FCF-4DEE-9B5B-8D7BB1DCA4D6}|Task 5.1\\Task 5.1.csproj|c:\\users\\user\\desktop\\labworks_2026\\labworks_\u21169\\task 5.1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{90E9EDA3-2FCF-4DEE-9B5B-8D7BB1DCA4D6}|Task 5.1\\Task 5.1.csproj|solutionrelative:task 5.1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\LabWorks_2026\\LabWorks_\u21169\\Task 5.1\\Program.cs",
+              "RelativeDocumentMoniker": "Task 5.1\\Program.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\LabWorks_2026\\LabWorks_\u21169\\Task 5.1\\Program.cs",
+              "RelativeToolTip": "Task 5.1\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-14T00:42:02.323Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\LabWorks_2026\\LabWorks_\u21169\\Task 5.2\\Program.cs",
+              "RelativeDocumentMoniker": "Task 5.2\\Program.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\LabWorks_2026\\LabWorks_\u21169\\Task 5.2\\Program.cs",
+              "RelativeToolTip": "Task 5.2\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-14T00:43:39.141Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\LabWorks_2026\\LabWorks_\u21169\\Task 5.3\\Program.cs",
+              "RelativeDocumentMoniker": "Task 5.3\\Program.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\LabWorks_2026\\LabWorks_\u21169\\Task 5.3\\Program.cs",
+              "RelativeToolTip": "Task 5.3\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-14T00:44:13.516Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\LabWorks_2026\\LabWorks_\u21169\\Task 5.4\\Program.cs",
+              "RelativeDocumentMoniker": "Task 5.4\\Program.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\LabWorks_2026\\LabWorks_\u21169\\Task 5.4\\Program.cs",
+              "RelativeToolTip": "Task 5.4\\Program.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-14T00:47:39.99Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\LabWorks_2026\\LabWorks_\u21169\\Task 5.5\\Program.cs",
+              "RelativeDocumentMoniker": "Task 5.5\\Program.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\LabWorks_2026\\LabWorks_\u21169\\Task 5.5\\Program.cs",
+              "RelativeToolTip": "Task 5.5\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-14T00:48:56.477Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
